@@ -1,0 +1,14 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+
+names: ['-', '- collaborate with your team on computer vision projects', '0', '1', '3', '4', 'Roboflow is an end-to-end computer vision platform that helps you', 'This dataset was exported via roboflow.com on May 11- 2024 at 2-08 PM GMT', 'riceleafdiseasedetection - v3 2024-05-11 9-07pm']-"Blight", "Brown Spot", "False Smut", "Healthy", "Leaf Smut", "Rice blast", "Stem Rot", "Tungro", "Background"]
+   
+roboflow:
+  workspace: mscitaiminiproject
+  project: rice-leaf-disease-detection-wwjaa
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mscitaiminiproject/rice-leaf-disease-detection-wwjaa/dataset/4

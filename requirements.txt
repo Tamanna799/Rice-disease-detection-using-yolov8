@@ -1,0 +1,7 @@
+streamlit
+Pillow
+ultralytics
+pyttsx3
+numpy
+torch
+opencv-python

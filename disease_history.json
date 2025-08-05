@@ -1,0 +1,355 @@
+[
+  {
+    "timestamp": "2025-06-20 07:02:38.846489",
+    "results": [
+      "Blight"
+    ]
+  },
+  {
+    "timestamp": "2025-06-20 07:03:03.599342",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-06-20 07:07:31.208633",
+    "results": [
+      "Tungro",
+      "Tungro",
+      "Tungro"
+    ]
+  },
+  {
+    "timestamp": "2025-06-24 19:50:58.669710",
+    "results": [
+      "Blight"
+    ]
+  },
+  {
+    "timestamp": "2025-07-02 11:51:21.031354",
+    "results": [
+      "Tungro"
+    ]
+  },
+  {
+    "timestamp": "2025-07-02 11:51:43.459223",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-02 11:51:59.040972",
+    "results": [
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-02 11:52:13.542666",
+    "results": [
+      "Tungro"
+    ]
+  },
+  {
+    "timestamp": "2025-07-02 11:52:24.906352",
+    "results": [
+      "Blight",
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-02 11:52:39.757446",
+    "results": [
+      "Tungro",
+      "Stem Rot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:09:13.935491",
+    "results": [
+      "Brown spot",
+      "Brown spot",
+      "Brown spot",
+      "Brown spot",
+      "Brown spot",
+      "Brown spot",
+      "Brown spot",
+      "Brown spot",
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:09:45.871430",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:09:51.554332",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:10:13.268700",
+    "results": [
+      "Stem Rot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:12:15.928114",
+    "results": [
+      "Brown spot",
+      "Brown spot",
+      "Brown spot",
+      "Brown spot",
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:13:06.050498",
+    "results": [
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:23:02.714515",
+    "results": [
+      "Tungro"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:23:15.077830",
+    "results": [
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:23:15.466060",
+    "results": [
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:23:19.809707",
+    "results": [
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:23:43.186170",
+    "results": [
+      "Blight"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:24:04.820651",
+    "results": [
+      "Brown spot",
+      "Brown spot",
+      "Brown spot",
+      "Brown spot",
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:24:43.343419",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:25:12.298835",
+    "results": [
+      "Rice blast",
+      "Rice blast",
+      "Rice blast"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:25:32.637133",
+    "results": [
+      "Tungro"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:27:29.913422",
+    "results": [
+      "Rice blast",
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:36:24.133883",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:36:36.336760",
+    "results": [
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:36:47.934728",
+    "results": [
+      "Blight",
+      "Blight"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:37:01.008263",
+    "results": [
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast",
+      "Rice blast"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:37:16.317989",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:45:58.074339",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:46:09.174586",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:46:23.173434",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:47:20.356176",
+    "results": [
+      "Rice blast",
+      "Rice blast",
+      "Rice blast"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:47:33.272921",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:47:48.539508",
+    "results": [
+      "False Smut",
+      "False Smut",
+      "False Smut",
+      "False Smut",
+      "False Smut",
+      "False Smut"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:48:00.872525",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:48:38.955427",
+    "results": [
+      "Stem Rot",
+      "Stem Rot",
+      "Stem Rot",
+      "Stem Rot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:48:59.954236",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:49:13.054153",
+    "results": [
+      "Leaf Smut",
+      "Leaf Smut",
+      "Leaf Smut"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:49:31.420276",
+    "results": [
+      "Blight"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:49:46.103568",
+    "results": [
+      "False Smut",
+      "False Smut",
+      "False Smut"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:50:03.486904",
+    "results": [
+      "Brown spot"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:50:23.270290",
+    "results": [
+      "False Smut"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:50:52.718985",
+    "results": [
+      "No disease detected"
+    ]
+  },
+  {
+    "timestamp": "2025-07-13 16:51:39.253351",
+    "results": [
+      "False Smut",
+      "False Smut"
+    ]
+  }
+]
