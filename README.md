@@ -5,7 +5,7 @@ Project Title: Rice Crop Disease Detection using YOLOv8
 
 Contents:
 - Report: Final written report in PDF format.
-- Source_Code: Flask-based web app using YOLOv12 for image detection.
+- Source_Code: Flask-based web app using YOLOv8 for image detection.
 - Dataset_Samples: Sample images used for demo purposes only.Dataset downloaded from Roboflow.
 - Model: Trained model weights (best.pt).
 
